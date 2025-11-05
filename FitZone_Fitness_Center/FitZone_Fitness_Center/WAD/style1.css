@@ -1,0 +1,105 @@
+*{
+   margin: 5px;
+   padding: 10px;
+   box-sizing: border-box;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;  /* apply for all the content*/
+   
+}
+
+body{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+   background-color:rgb(254, 254, 253) ;
+
+}
+
+.wrapper{                  /* wrapper section displays the login area and uder that other elements in here */
+   width: 500px;           
+   background-color: rgb(71, 175, 187);
+   color: aliceblue;
+   border-radius: 30px;
+   
+}
+
+.wrapper h1{               /* Under wrapper h1 text display */
+   font-size: 30px;
+   text-align: center;
+}
+
+.wrapper .input-box{               /* Under wrapper only input box display  */
+   width: 100%;
+   height: 39px;
+   background-color: rgb(255, 255, 255);
+   margin: 30px 0;
+   border-radius: 40px;                /* radius of round border */
+}
+
+.input-box .input{              /* Under wrapper input text area displays */
+   width: 100%;
+   height: 0px;
+   background:transparent;
+   border: none;
+   outline: none;
+   border: 0px solid rgb(255, 255, 255);
+   border-radius: 40px;
+   text-align: left;
+   font-size: 15px;
+   
+}
+
+
+.input-box input::placeholder{
+   color: rgba(3, 16, 27, 0.541);
+}
+
+
+
+.wrapper .btn{             /* Under wrapper login button displays */
+   width: 40%;
+   height: 40px;
+   float: left;
+   background-color: rgb(255, 255, 255);
+   margin: 30px 0;
+   border-radius: 40px; 
+   border:none;
+   outline: none;      /* boarders and outlines remove*/
+   text-align: center;
+   font-style: normal;
+   
+}
+
+.wrapper .btn1{             /* Under wrapper login button displays */
+  width: 40%;
+  height: 40px;
+  float: right;
+  background-color: rgb(255, 255, 255);
+  margin: 30px 0;
+  border-radius: 40px; 
+  border:none;
+  outline: none;      /* boarders and outlines remove*/
+  text-align: center;
+  font-style: normal;
+  
+}
+
+.remember_forgot{
+   text-align: center;
+   padding-bottom: 2%;
+}
+
+.label {
+   color: black;
+   text-align: left;
+}
+
+.register_link{
+  text-align: center;
+  color: black;
+  padding-bottom: 3%;
+  padding-top: 20%;
+  font-style: normal;
+}
+
+
